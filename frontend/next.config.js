@@ -1,12 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  experimental: {
-    appDir: true,
-  },
   output: 'export',
   // Allow all domains for development
   images: {
-    domains: ['*'],
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: 'https',
