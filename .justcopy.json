@@ -1,0 +1,38 @@
+{
+  "id": "fullstack-auth-starter",
+  "name": "Fullstack Auth Starter",
+  "description": "Complete fullstack app with Next.js, Express, SQLite, and JWT authentication",
+  "templatePath": "projects/fullstack-auth-starter",
+  "tags": [
+    "fullstack",
+    "authentication",
+    "jwt",
+    "sqlite",
+    "nextjs",
+    "express"
+  ],
+  "stack": [
+    "nextjs",
+    "express",
+    "sqlite",
+    "typescript",
+    "tailwind"
+  ],
+  "popularity": 95,
+  "demo": "https://www.loom.com/share/b5233026e2e240a5ad4e6bb622a6ab64",
+  "features": [
+    "JWT Authentication with database sessions",
+    "User registration and login",
+    "Protected routes and API endpoints",
+    "SQLite database with migrations",
+    "Beautiful UI with Tailwind CSS",
+    "Framer Motion animations",
+    "Project management dashboard",
+    "Responsive design"
+  ],
+  "category": "fullstack",
+  "difficulty": "intermediate",
+  "estimatedSetupTime": "5 minutes",
+  "repository": "https://github.com/justcopyai/justcopy-fullstack-starter",
+  "documentation": "https://github.com/justcopyai/justcopy-fullstack-starter#readme"
+}
