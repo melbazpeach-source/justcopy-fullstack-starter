@@ -2,7 +2,6 @@
   "id": "fullstack-auth-starter",
   "name": "Fullstack Auth Starter",
   "description": "Complete fullstack app with Next.js, Express, SQLite, and JWT authentication",
-  "templatePath": "projects/fullstack-auth-starter",
   "tags": [
     "fullstack",
     "authentication",
