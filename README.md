@@ -1,6 +1,6 @@
 # Fullstack Auth Starter
 
-Production-ready fullstack template with Next.js, Express, SQLite, and JWT authentication.
+Complete fullstack app with Next.js, Express, JustCopyDB, and JWT authentication.
 
 ## 📹 Demo Video
 
@@ -47,7 +47,7 @@ Watch the template in action:
 - 🔐 **JWT Authentication** - Secure user auth with register/login
 - ⚡ **Next.js 14** - Modern React with App Router
 - 🚀 **Express.js** - Fast, minimal backend
-- 💾 **SQLite** - Lightweight, serverless database
+- 💾 **JustCopyDB** - Persistent cloud database
 - 🎨 **TailwindCSS** - Beautiful, responsive UI
 - 🌊 **Framer Motion** - Smooth animations
 - 📱 **Mobile Responsive** - Works on all devices
@@ -63,10 +63,10 @@ Watch the template in action:
 
 ### Backend
 - **Framework**: Express.js
-- **Database**: SQLite
-- **Auth**: JWT (jsonwebtoken)
-- **Validation**: Express middleware
-- **Security**: bcrypt, cors
+- **Database**: JustCopyDB
+- **Auth**: JustCopyAuth (JWT-based)
+- **Storage**: JustCopyStorage
+- **Security**: cors, authentication middleware
 
 ## Project Structure
 
@@ -115,12 +115,12 @@ npm run dev
 
 ## Environment Variables
 
-Create `.env` in backend directory:
+Environment variables are automatically configured by JustCopy.ai when deployed. For local development, the backend uses JustCopyDB libraries which auto-configure from the environment.
+
+Optional `.env` in backend directory:
 
 ```env
 NODE_ENV=development
-JWT_SECRET=your-super-secret-jwt-key
-DATABASE_URL=sqlite:./data/database.sqlite
 PORT=3001
 ```
 

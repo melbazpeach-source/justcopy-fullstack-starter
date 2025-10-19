@@ -5,6 +5,7 @@
   "main": "server.js",
   "scripts": {
     "dev": "nodemon server.js",
+    "prebuild": "npm install && mkdir -p data",
     "start": "node server.js",
     "build": "echo 'No build step required for plain JavaScript'",
     "test": "echo \"Error: no test specified\" && exit 1"
